@@ -2,7 +2,7 @@
 import { defineConfig } from 'vite';
 
 export default defineConfig({
-    base: '/new-portfolio/', // GitHub Pages base path
+    base: '/portfolio/', // GitHub Pages base path
     build: {
         outDir: 'dist',
     },

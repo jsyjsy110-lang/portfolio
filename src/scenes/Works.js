@@ -4,10 +4,10 @@ export class WorksScene {
     this.container = document.createElement('div');
     this.container.className = 'scene works-scene';
     this.projects = [
-      { id: 1, title: 'Crystal Brewing', category: 'Product Design', img: '/projects/crystal.png', size: 'large' },
-      { id: 2, title: 'Air Capsule', category: 'Industrial', img: '/projects/air_capsule.png', size: 'tall' },
-      { id: 3, title: 'Around Sound', category: 'Audio Device', img: '/projects/around_sound_1.png', size: 'medium' },
-      { id: 4, title: 'Sound Concept', category: '3D Visual', img: '/projects/around_sound_2.png', size: 'medium' },
+      { id: 1, title: 'Crystal Brewing', category: 'Product Design', img: 'projects/crystal.png', size: 'large' },
+      { id: 2, title: 'Air Capsule', category: 'Industrial', img: 'projects/air_capsule.png', size: 'tall' },
+      { id: 3, title: 'Around Sound', category: 'Audio Device', img: 'projects/around_sound_1.png', size: 'medium' },
+      { id: 4, title: 'Sound Concept', category: '3D Visual', img: 'projects/around_sound_2.png', size: 'medium' },
       { id: 5, title: 'Ethereal Shapes', category: 'Visual Art', img: 'https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?q=80&w=800', size: 'small' },
       { id: 6, title: 'Winter Void', category: 'Concept', img: 'https://images.unsplash.com/photo-1478131143081-80f7f84ca84d?q=80&w=800', size: 'small' }
     ];
